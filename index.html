@@ -34,8 +34,7 @@ nav a{text-decoration:none;padding:10px 0}
 nav a:hover{text-decoration:underline}
 nav b{margin-right:auto}
 header.band{padding-top:16px;padding-bottom:0;overflow:clip}
-.hero{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center;padding-top:clamp(32px,5vw,64px)}
-.hero>div:first-child{padding-bottom:clamp(40px,6vw,80px)}
+.hero{padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,104px)}
 h1{font-size:clamp(40px,5.4vw,60px)}
 .role{color:var(--sky);font-size:20px;margin:10px 0 22px}
 .lead{font-size:18px;color:#d5dff0}
@@ -43,9 +42,6 @@ h1{font-size:clamp(40px,5.4vw,60px)}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;border:1px solid #5f7396;text-decoration:none;font-weight:600}
 .btn:hover{border-color:#fff}
 .btn.main{background:#fff;border-color:#fff;color:var(--navy)}
-.shots{position:relative;align-self:end;padding-left:12%}
-.shots .wide{width:125%;max-width:none;border-radius:12px 0 0 0}
-.shots .phone{position:absolute;left:0;bottom:-40px;width:34%;border-radius:20px;border:5px solid #26344f}
 
 .proj{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px;align-items:center;padding-block:40px;border-top:1px solid var(--rule)}
 .proj:last-child{padding-bottom:0}
@@ -68,8 +64,7 @@ dt{font-weight:600}dd{margin:2px 0 0;max-width:68ch}
 footer .lead{margin-top:-14px}
 footer h2{margin-bottom:28px}
 @media(max-width:800px){
- .hero,.proj,.job{grid-template-columns:1fr}
- .hero{gap:0}
+ .proj,.job{grid-template-columns:1fr}
  nav b{width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -84,10 +79,6 @@ footer h2{margin-bottom:28px}
       <p class="role">Senior Fullstack Developer, Bangkok</p>
       <p class="lead">I have spent over 8 years building retail, e-commerce and logistics systems used by customers and stores across Thailand, from React and Angular screens to event-driven services in Node.js, Java and PHP.</p>
       <div class="btns"><a class="btn main" href="#projects">See projects</a><a class="btn" href="Kaship_Salem_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://github.com/shipsalem-cyber">GitHub</a></div>
-    </div>
-    <div class="shots">
-      <img class="wide" src="img/sop-viewer.jpg" width="1800" height="1170" alt="SOP and Recipe Viewer showing a pour-over coffee recipe">
-      <img class="phone" src="img/bill-splitter.jpg" width="780" height="1560" alt="Bill Splitter on a phone showing three trip receipts">
     </div>
   </div>
 </div></header>
