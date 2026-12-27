@@ -94,7 +94,7 @@ footer h2{margin-bottom:28px}
 
 <main>
 <section class="band" id="projects"><div class="in">
-  <h2>Projects</h2>
+  <h2>Personal projects</h2>
   <article class="proj">
     <div>
       <h3>Bill Splitter</h3>
@@ -125,18 +125,6 @@ footer h2{margin-bottom:28px}
   </article>
   <article class="proj text">
     <div>
-      <h3>Silent print bridge for Windows</h3>
-      <p>A Tauri desktop app that lets a web page send PDFs and labels straight to a local printer, with no print dialog. I extended the open-source <a href="https://github.com/NaturalDevCR/print-my-bridge">print-my-bridge</a> by NaturalDevCR, mainly its Windows printing.</p>
-      <ul>
-        <li>Added silent PDF printing through SumatraPDF, with Adobe Reader as a fallback</li>
-        <li>Added exact paper sizes, such as 4x6 inch labels and A6, even when the printer driver has no matching setting</li>
-        <li>Added printing from a URL and a GitHub Actions build for the Windows installer</li>
-      </ul>
-      <p class="tech">Rust, Tauri, JavaScript, PowerShell, GitHub Actions</p>
-    </div>
-  </article>
-  <article class="proj text">
-    <div>
       <h3>Claude Chat CLI</h3>
       <p>A terminal chatbot on the Claude API, built as a working example of streaming replies, prompt caching, typed error handling and MCP servers.</p>
       <p class="tech">TypeScript, Node.js, Anthropic SDK, MCP</p>
@@ -153,6 +141,7 @@ footer h2{margin-bottom:28px}
       <h3>Senior Developer, Ascend Commerce</h3>
       <dl>
         <div><dt>Lotus's (formerly Tesco Lotus) retail platform</dt><dd>Developed features using C#/.NET, Java, Apache Camel, React and Fluent Commerce order management. Built lightweight cross-platform desktop apps for store staff with Tauri (Rust).</dd></div>
+        <div><dt>Lotus's print app</dt><dd>Extended the open-source <a href="https://github.com/NaturalDevCR/print-my-bridge">print-my-bridge</a> (Tauri, Rust) so web pages can print PDFs and labels on Windows with no print dialog. Added exact paper sizes such as 4x6 inch labels and A6, printing from a URL, and an automated build for the Windows installer.</dd></div>
         <div><dt>Lastmile logistics tracking</dt><dd>Designed and built real-time parcel tracking with Node.js, React and MongoDB. Moved status updates from batch processing to event streams on Apache Kafka, so customers and operators saw changes sooner.</dd></div>
         <div><dt>Makro web admin</dt><dd>Built an Angular and Node.js portal that staff use to manage inventory and orders.</dd></div>
         <div><dt>Wemall marketplace</dt><dd>Built and secured REST APIs in PHP/Laravel for a multi-vendor e-commerce platform.</dd></div>
